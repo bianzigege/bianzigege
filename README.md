@@ -24,12 +24,19 @@
 
 | 项目 | 一句话 | 方向 | 试用 |
 |---|---|---|---|
+| [会议录音纪要 Meeting Recorder](https://github.com/bianzigege/meeting-recorder) | 会议软件一用麦克风就提醒你录，录完在本机离线转写，再整理成纪要和待办 | macOS 工具 · 主动提醒 | [网页版 ↗](https://sanhui-kaigong.pages.dev) |
 | [千川素材结构拆解 Skill](https://github.com/bianzigege/qianchuan-material-breakdown-skill) | 把一条短视频拆成镜头、口播、卖点卡片和仿拍方案，归档到飞书 / 钉钉 | 电商 · 短视频 | [百炼版 ↗](https://github.com/bianzigege/qianchuan-material-breakdown-skill-bailian) |
 | [MacSweeper](https://github.com/bianzigege/MacSweeper) | 只清会自动重建的缓存，所有操作可撤销的 Mac 清理工具 | macOS 工具 | [下载 ↗](https://github.com/bianzigege/MacSweeper/releases) |
 | [开口泰 · 安心游泰国](https://github.com/bianzigege/kaikoutai-anxin) | 不靠中间人，直接跟泰国人打交道的旅行助手 | AI 旅行 | [在线 ↗](https://bianzithai.pages.dev/trip) |
 | [Avatar Sticker Pack](https://github.com/bianzigege/avatar-sticker-pack) | 同一人设生成真人比例 + Q 版两套表情包贴纸 | 图像 Skill | [下载 Skill ↗](https://github.com/bianzigege/avatar-sticker-pack/releases) |
 | [AI 浓度检测器](https://github.com/bianzigege/ai-density-detector) | 浏览器本地识别中文文案的 AI 味，只告诉你哪里像、为什么、怎么改 | 写作工具 | [在线 ↗](https://ai-density-detector.poodles-gasses-4y.chatgpt.site) |
 | [拆封 CoverLab](https://github.com/bianzigege/coverlab-editor) | 把参考封面拆成可编辑图层，OCR 识字、换字换色、导出 | 封面工具 | [在线 ↗](https://bianzigege.github.io/coverlab-editor/) |
+
+## AI 获奖
+
+- **2026 飞猪 AI 旅行创新大赛** — 决赛 8 强，作品「[开口泰 · 安心游泰国](https://github.com/bianzigege/kaikoutai-anxin)」
+- **灵光黑客松** — Top 10
+- **其他获奖** — 百炼大赛 · SophNet 大赛 · WeaveFox 黑客松 · Happy Shrimp AIMV
 
 ## 更多
 
