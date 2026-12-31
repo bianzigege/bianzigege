@@ -17,7 +17,7 @@
 
 ## 正在做
 
-- **[开口泰 · 安心游泰国](https://github.com/bianzigege/kaikoutai-anxin)** — 泰国旅行翻译与防坑助手：拍一下看懂、实时同传、断网也能用。2026 飞猪 AI 旅行创新大赛参赛作品。[在线体验 ↗](https://bianzithai.pages.dev/trip)
+- **[开口泰 · 安心游泰国](https://github.com/bianzigege/kaikoutai-anxin)** — 泰国旅行翻译与防坑助手：拍一下看懂、实时同传、断网也能用。2026 飞猪 AI 旅行创新大赛一等奖。[在线体验 ↗](https://bianzithai.pages.dev/trip)
 - **[MacSweeper](https://github.com/bianzigege/MacSweeper)** — 安全、透明、免费的 Mac 垃圾清理工具。只移到废纸篓，从不直接删除；不联网、不收集。原生 SwiftUI。
 
 ## 代表作
@@ -34,7 +34,8 @@
 
 ## AI 获奖
 
-- **2026 飞猪 AI 旅行创新大赛** — 决赛 8 强，作品「[开口泰 · 安心游泰国](https://github.com/bianzigege/kaikoutai-anxin)」
+- **2026 飞猪 AI 旅行创新大赛** — 一等奖「[开口泰 · 安心游泰国](https://github.com/bianzigege/kaikoutai-anxin)」、三等奖「[出片搭子](https://github.com/bianzigege/chupian-dazi)」（[官方名单 ↗](https://modelstudioai.github.io/feizhu-2026/preliminary-results/)）
+- **2026 支付宝涌现奖** — 首轮入围 200 强，作品「车主月账单」
 - **灵光黑客松** — Top 10
 - **其他获奖** — 百炼大赛 · SophNet 大赛 · WeaveFox 黑客松 · Happy Shrimp AIMV
 
